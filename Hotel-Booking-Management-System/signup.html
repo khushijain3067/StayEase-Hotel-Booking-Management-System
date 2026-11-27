@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create account | StayEase</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+    <header class="site-header"><nav class="navbar container"><a class="brand" href="index.html"><span class="brand-mark">S</span> StayEase</a><a class="back-link" href="index.html">← Back to home</a></nav></header>
+    <main class="auth-wrap container">
+        <section class="auth-card">
+            <p class="eyebrow">Start exploring</p>
+            <h1>Create your account</h1>
+            <p class="muted">Save your bookings and keep your travel plans together.</p>
+            <form id="signupForm" class="stack-form" novalidate>
+                <label>Full name<input type="text" id="signupName" autocomplete="name" required minlength="2" placeholder="Your name"></label>
+                <label>Email address<input type="email" id="signupEmail" autocomplete="email" required placeholder="you@example.com"></label>
+                <label>Password<input type="password" id="signupPassword" autocomplete="new-password" required minlength="6" placeholder="At least 6 characters"></label>
+                <label>Confirm password<input type="password" id="confirmPassword" autocomplete="new-password" required placeholder="Enter password again"></label>
+                <p class="form-message" id="signupMessage" aria-live="polite"></p>
+                <button class="button button-full" type="submit">Create account</button>
+            </form>
+            <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+        </section>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

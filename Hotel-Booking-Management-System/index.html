@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find your next stay with StayEase.">
+    <title>StayEase | Find your perfect stay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container">
+            <a class="brand" href="index.html"><span class="brand-mark">S</span> StayEase</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+            <div class="nav-links" id="navLinks">
+                <a class="active" href="index.html">Home</a>
+                <a href="#popular">Explore stays</a>
+                <a href="my-bookings.html">My bookings</a>
+                <span id="accountLinks"><a href="login.html">Log in</a><a class="button button-small" href="signup.html">Sign up</a></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow">A better way to get away</p>
+                <h1>Find a stay that<br><em>feels like yours.</em></h1>
+                <p class="hero-copy">Thoughtful places, easy bookings, and more room for the moments that matter.</p>
+                <form class="search-panel" id="hotelSearchForm">
+                    <label class="search-field">
+                        <span>Destination or hotel</span>
+                        <input type="search" id="searchLocation" placeholder="Try Jaipur or The Fern">
+                    </label>
+                    <label class="search-field">
+                        <span>Check-in</span>
+                        <input type="date" id="searchCheckin">
+                    </label>
+                    <label class="search-field">
+                        <span>Check-out</span>
+                        <input type="date" id="searchCheckout">
+                    </label>
+                    <label class="search-field guest-search">
+                        <span>Guests</span>
+                        <select id="searchGuests">
+                            <option value="1">1 guest</option>
+                            <option value="2" selected>2 guests</option>
+                            <option value="3">3 guests</option>
+                            <option value="4">4 guests</option>
+                        </select>
+                    </label>
+                    <button class="button search-button" type="submit">Search stays <span>→</span></button>
+                </form>
+            </div>
+            <div class="hero-note">Curated stays · Clear prices · Simple booking</div>
+        </section>
+
+        <section class="section container" id="popular">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">A few places to begin</p>
+                    <h2>Popular stays</h2>
+                    <p class="muted">Handpicked spaces for your next little escape.</p>
+                </div>
+                <div class="sort-control">
+                    <label for="sortHotels">Sort by</label>
+                    <select id="sortHotels">
+                        <option value="recommended">Recommended</option>
+                        <option value="low-high">Price: low to high</option>
+                        <option value="high-low">Price: high to low</option>
+                    </select>
+                </div>
+            </div>
+            <div class="hotel-grid" id="hotelGrid"></div>
+            <p class="empty-state hidden" id="noHotels">No stays match that search. Try another city or hotel name.</p>
+        </section>
+
+        <section class="feature-section">
+            <div class="container feature-layout">
+                <div>
+                    <p class="eyebrow">The StayEase difference</p>
+                    <h2>Good trips start<br>with a little ease.</h2>
+                </div>
+                <div class="feature-list">
+                    <article class="feature-item"><span>01</span><div><h3>Handpicked places</h3><p>Browse a considered collection of comfortable, welcoming stays.</p></div></article>
+                    <article class="feature-item"><span>02</span><div><h3>Know what you pay</h3><p>See your room total and taxes before confirming your reservation.</p></div></article>
+                    <article class="feature-item"><span>03</span><div><h3>Your plans, together</h3><p>Keep your reservations in one simple place and cancel demo bookings easily.</p></div></article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a class="brand brand-light" href="index.html"><span class="brand-mark">S</span> StayEase</a>
+            <p>Make room for a better stay.</p>
+            <small>© 2026 StayEase. College project demonstration.</small>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
